@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEIDAS | Premium Abayas & Islamic Women's Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/48/hijab.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-star-and-crescent"></i>
+                <span>HEIDAS</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#abayas">Abayas</a></li>
+                <li><a href="#hijabs">Hijabs</a></li>
+                <li><a href="#accessories">Accessories</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="nav-icons">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#" class="cart-icon" id="cartBtn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                    <a href="https://wa.me/your-number" target="_blank" class="whatsapp-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Elegance in <span class="highlight">Modesty</span></h1>
+                <p>Discover our premium collection of abayas, hijabs, and Islamic wear crafted with luxury fabrics and exquisite embroidery for the modern Muslimah.</p>
+                <div class="hero-buttons">
+                    <a href="#abayas" class="btn-primary">Shop Abayas</a>
+                    <a href="https://wa.me/your-number" class="btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Main hero image - use your best abaya image here -->
+                <img src="abaya-hero.jpg" alt="Elegant abaya design from HEIDAS">
+            </div>
+        </div>
+        <div class="hero-pattern">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-moon"></i>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Collections</span>
+                <h2>Modest Fashion <span class="highlight">Perfected</span></h2>
+                <p class="section-subtitle">Handcrafted with love and devotion to Islamic principles</p>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <div class="collection-img">
+                        <img src="abaya-1.jpg" alt="Luxury Abayas">
+                    </div>
+                    <h3>Luxury Abayas</h3>
+                    <p>Embroidered and plain designs in premium fabrics</p>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-img">
+                        <img src="hijab-collection.jpg" alt="Silk Hijabs">
+                    </div>
+                    <h3>Silk Hijabs</h3>
+                    <p>Premium silk, chiffon, and jersey hijabs</p>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-img">
+                        <img src="evening-wear.jpg" alt="Evening Wear">
+                    </div>
+                    <h3>Evening Wear</h3>
+                    <p>Special occasion dresses and embellished abayas</p>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-img">
+                        <img src="casual-wear.jpg" alt="Casual Wear">
+                    </div>
+                    <h3>Casual Wear</h3>
+                    <p>Comfortable daily wear modest clothing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Abayas -->
+    <section class="featured" id="abayas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Featured Collection</span>
+                <h2>Signature <span class="highlight">Abayas</span></h2>
+                <p class="section-subtitle">Our best-selling abaya designs</p>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="black">Black</button>
+                <button class="filter-btn" data-filter="purple">Purple</button>
+                <button class="filter-btn" data-filter="embroidery">Embroidered</button>
+                <button class="filter-btn" data-filter="open">Open Abayas</button>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Abaya 1 -->
+                <div class="product-card" data-category="black embroidery">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-img">
+                        <img src="img/abaya-1.jpg" alt="Royal Embroidered Black Abaya">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Embroidered Abaya</span>
+                        <h3>Royal Embroidered Black Abaya</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(48)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₵ 850.00</span>
+                            <span class="original">₵ 1,200.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Abaya 2 -->
+                <div class="product-card" data-category="purple">
+                    <div class="product-badge">New</div>
+                    <div class="product-img">
+                        <img src="img/abaya-2.jpg" alt="Lavender Silk Abaya">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Silk Abaya</span>
+                        <h3>Lavender Silk Abaya</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(32)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₵ 750.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Abaya 3 -->
+                <div class="product-card" data-category="open">
+                    <div class="product-badge">Sale</div>
+                    <div class="product-img">
+                        <img src="img/abaya-3.jpg" alt="Plum Open Abaya with Belt">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Open Abaya</span>
+                        <h3>Plum Open Abaya with Belt</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(67)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₵ 680.00</span>
+                            <span class="original">₵ 850.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Abaya 4 -->
+                <div class="product-card" data-category="black">
+                    <div class="product-img">
+                        <img src="img/abaya-4.jpg" alt="Classic Black Abaya">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Daily Wear</span>
+                        <h3>Classic Black Abaya</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(89)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₵ 550.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Abaya 5 -->
+                <div class="product-card" data-category="purple embroidery">
+                    <div class="product-badge">New</div>
+                    <div class="product-img">
+                        <img src="img/abaya-5.jpg" alt="Purple Embroidered Abaya">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Embroidered Abaya</span>
+                        <h3>Purple Embroidered Abaya</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(42)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₵ 920.00</span>
+                            <span class="original">₵ 1,100.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Abaya 6 -->
+                <div class="product-card" data-category="open">
+                    <div class="product-img">
+                        <img src="img/abaya-6.jpg" alt="Burgundy Open Abaya">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Open Abaya</span>
+                        <h3>Burgundy Open Abaya</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(38)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₵ 720.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Abaya 7 -->
+                <div class="product-card" data-category="black">
+                    <div class="product-badge">Sale</div>
+                    <div class="product-img">
+                        <img src="img/abaya-7.jpg" alt="Simple Black Abaya">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Daily Wear</span>
+                        <h3>Simple Black Abaya</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(56)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₵ 480.00</span>
+                            <span class="original">₵ 600.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Abaya 8 -->
+                <div class="product-card" data-category="purple">
+                    <div class="product-badge">Limited</div>
+                    <div class="product-img">
+                        <img src="img/abaya-6.jpg" alt="Royal Purple Abaya">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Luxury Abaya</span>
+                        <h3>Royal Purple Abaya</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(24)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current">₵ 1,050.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="shop.html" class="btn-secondary">View All Abayas →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hijabs Section -->
+    <section class="hijabs" id="hijabs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Hijab Collection</span>
+                <h2>Elegant <span class="highlight">Hijabs</span></h2>
+                <p class="section-subtitle">Premium fabrics for complete modest elegance</p>
+            </div>
+            
+            <div class="hijabs-grid">
+                <div class="hijab-card">
+                    <div class="hijab-img">
+                        <img src="hijab-1.jpg" alt="Premium Silk Hijab">
+                    </div>
+                    <div class="hijab-info">
+                        <h3>Premium Silk Hijab</h3>
+                        <p>Luxury silk with elegant drape</p>
+                        <span class="price">₵ 120.00</span>
+                    </div>
+                </div>
+                
+                <div class="hijab-card">
+                    <div class="hijab-img">
+                        <img src="hijab-2.jpg" alt="Floral Chiffon Hijab">
+                    </div>
+                    <div class="hijab-info">
+                        <h3>Floral Chiffon Hijab</h3>
+                        <p>Lightweight with floral prints</p>
+                        <span class="price">₵ 85.00</span>
+                    </div>
+                </div>
+                
+                <div class="hijab-card">
+                    <div class="hijab-img">
+                        <img src="hijab-3.jpg" alt="Comfort Jersey Hijab">
+                    </div>
+                    <div class="hijab-info">
+                        <h3>Comfort Jersey Hijab</h3>
+                        <p>Stretchy and comfortable daily wear</p>
+                        <span class="price">₵ 65.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label">Our Story</span>
+                    <h2>HEIDAS: <span class="highlight">Modesty Meets Style</span></h2>
+                    <p>Founded with a vision to provide elegant, modest fashion for Muslim women, HEIDAS combines traditional Islamic values with contemporary design. Each piece is carefully crafted to ensure comfort, quality, and style.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-hands-helping"></i>
+                            <h4>Ethical Production</h4>
+                            <p>Fair wages and safe working conditions</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Quality Materials</h4>
+                            <p>Premium fabrics that last</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h4>Made with Love</h4>
+                            <p>Each piece crafted with devotion</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="about-image.jpg" alt="HEIDAS Store">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get in Touch</span>
+                <h2>Contact <span class="highlight">HEIDAS</span></h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-method">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp Orders</h4>
+                            <p>Fastest way to order and inquire</p>
+                            <a href="https://wa.me/your-number" class="whatsapp-link">Click to Chat on WhatsApp</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>Mon-Fri: 9am-6pm, Sat: 10am-4pm</p>
+                            <a href="tel:+233XXXXXXXXX">+233 XX XXX XXXX</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>For business inquiries</p>
+                            <a href="mailto:info@heidas.com">info@heidas.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Accra, Ghana</p>
+                            <span>Visit our showroom</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                        <input type="tel" placeholder="Phone Number">
+                        <select required>
+                            <option value="" disabled selected>What are you interested in?</option>
+                            <option>Abaya Collection</option>
+                            <option>Hijab Collection</option>
+                            <option>Custom Orders</option>
+                            <option>Size Inquiry</option>
+                            <option>Other</option>
+                        </select>
+                        <textarea placeholder="Your Message" rows="4" required></textarea>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-star-and-crescent"></i>
+                        <span>HEIDAS</span>
+                    </a>
+                    <p>Modest fashion for the modern Muslimah. Elegance in every stitch.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="https://wa.me/your-number"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#abayas">Abayas</a></li>
+                        <li><a href="#hijabs">Hijabs</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">About HEIDAS</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Join Our Community</h4>
+                    <p>Subscribe for updates on new collections and exclusive offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 HEIDAS. All rights reserved. Modest fashion for modern Muslimahs.</p>
+                <p>Made with <i class="fas fa-heart" style="color: #ff4757;"></i> for the Ummah</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/your-number" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>Order Now</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

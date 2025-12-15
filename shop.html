@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Master Tailor Accessories</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/ios-filled/50/000000/tape-measure.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Master<span>Tailor</span></a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#portfolio">Portfolio</a></li>
+                <li><a href="index.html#featured">Featured</a></li>
+                <li><a href="shop.html" class="active">All Products</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li class="cart-icon">
+                    <a href="#" id="cartBtn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Shop Header -->
+    <section class="shop-header">
+        <div class="container">
+            <h1>Tailor Shop</h1>
+            <p>Quality accessories and bespoke items crafted with care</p>
+        </div>
+    </section>
+
+    <!-- Shop Main Content -->
+    <section class="shop-main">
+        <div class="container">
+            <div class="shop-controls">
+                <div class="shop-search">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="shop-filter">
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="accessories">Accessories</option>
+                        <option value="care">Care Products</option>
+                        <option value="gifts">Gifts</option>
+                        <option value="fabrics">Fabrics</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="shop-products" id="shopProducts">
+                <!-- Products loaded via JS -->
+            </div>
+
+            <!-- WhatsApp Order CTA -->
+            <div class="whatsapp-order">
+                <div class="whatsapp-order-content">
+                    <div class="whatsapp-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="whatsapp-text">
+                        <h3>Order Directly via WhatsApp!</h3>
+                        <p>Get personalized assistance and faster service by ordering through WhatsApp.</p>
+                    </div>
+                    <a href="https://wa.me/233201276381?text=Hello!%20I'd%20like%20to%20order%20from%20your%20shop.%20Can%20you%20help%20me?" 
+                       class="btn-whatsapp-large" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Your Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items loaded here -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your cart is empty</p>
+                <a href="#shopProducts" class="btn-secondary">Continue Shopping</a>
+            </div>
+        </div>
+        <div class="cart-summary">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">GHS 0.00</span>
+            </div>
+            <div class="cart-actions">
+                <button class="btn-secondary" id="continueShopping">Continue Shopping</button>
+                <button class="btn-primary" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+            <div class="whatsapp-checkout">
+                <p>Prefer to order via WhatsApp?</p>
+                <a href="https://wa.me/233201276381" class="btn-whatsapp" target="_blank" id="whatsappOrderBtn">
+                    <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Master Tailor Shop</h4>
+                    <p>Quality accessories and bespoke items. We ship across Ghana.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop Categories</h4>
+                    <ul>
+                        <li><a href="#accessories">Accessories</a></li>
+                        <li><a href="#care">Care Products</a></li>
+                        <li><a href="#gifts">Gift Items</a></li>
+                        <li><a href="#fabrics">Fabrics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact & Support</h4>
+                    <p><i class="fas fa-phone"></i> 020 127 6381</p>
+                    <p><i class="fab fa-whatsapp"></i> WhatsApp Order: 020 127 6381</p>
+                    <p><i class="fas fa-truck"></i> Delivery across Ghana</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method"><i class="fas fa-mobile-alt"></i> Mobile Money</span>
+                        <span class="payment-method"><i class="fas fa-university"></i> Bank Transfer</span>
+                        <span class="payment-method"><i class="fas fa-money-bill-wave"></i> Cash on Delivery</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Master Tailor. All rights reserved.</p>
+                <p><a href="index.html">Return to Homepage</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="shop.js"></script>
+</body>
+</html>
